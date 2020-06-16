@@ -1,3 +1,0 @@
-# Rover Station
-# Base Station
-
